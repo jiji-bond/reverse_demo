@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package test;
+
+message Person {
+    string name = 1;
+    int32 age = 2;
+}
+
+message Message {
+    string method = 1;
+    string payload = 2;
+}
